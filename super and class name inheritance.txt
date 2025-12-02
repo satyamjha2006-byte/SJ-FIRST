@@ -1,0 +1,3 @@
+classname.__init__(parameters with self)
+            or
+super.__init__(parameters without self)

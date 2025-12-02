@@ -1,0 +1,5 @@
+X=9
+Y=2
+Z=4
+AVERAGE=X/3+Y/3+Z/3
+print(AVERAGE)
